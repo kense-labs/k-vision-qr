@@ -1,7 +1,7 @@
 namespace vision_qr;
 
 import std;
-import .internal.core;
+import .internal.vision_qr_core;
 
 struct QrDecode {
     ok:          bool = false,
@@ -25,7 +25,7 @@ fn decode_qr(version: i64, grid_size: i64, finder_count: i64, payload: const i64
     if finder_count != 3 {
         return QrDecode { ok: false, rc: 2, .. };
     }
-    let cs = core::xor_parity(payload);
+    let cs = vision_qr_core::xor_parity(payload);
     if cs != (expected_xor & 255) {
         return QrDecode { ok: false, rc: 3, version: version, checksum: cs, .. };
     }

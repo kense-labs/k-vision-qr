@@ -1,4 +1,4 @@
-namespace core;
+namespace vision_qr_core;
 
 import std;
 
