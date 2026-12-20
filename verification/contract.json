@@ -1,0 +1,8 @@
+{
+  "scope": "QR 矩阵定位探测图案（Finder Patterns）与版本尺寸验证及字节载荷偶校验解码器。",
+  "domain": "QR 版本号 1..4、三定位符标志与偶校验比特共 24 组状态。",
+  "mutant": [
+    "    if version < 1 || version > 4 || grid_size != (17 + 4 * version) {",
+    "    if version < 1 || version >= 4 || grid_size != (17 + 4 * version) {"
+  ]
+}
