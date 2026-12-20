@@ -1,6 +1,6 @@
 # k-vision-qr
 
-K1797 · 二维码编解码 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1797 · 二维码编解码 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 QR 矩阵定位探测图案（Finder Patterns）与版本尺寸验证及字节载荷偶校验解码器。
 
@@ -11,7 +11,7 @@ QR 矩阵定位探测图案（Finder Patterns）与版本尺寸验证及字节�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import vision_qr;`：
 
 ```sh
-k add kense-labs/k-vision-qr --version "^0.1.0"
+k add kense-labs/k-vision-qr --version "^0.1.1"
 k lock
 k audit
 ```
